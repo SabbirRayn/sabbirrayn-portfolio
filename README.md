@@ -12,6 +12,8 @@
 
 ---
 
+![Sabbir Rayn portfolio](cover.png)
+
 ## Overview
 
 My portfolio site - an editorial hero, a card-deal showcase of the brands I run and grow, a career timeline, and live recreations of the systems I have built.
@@ -31,8 +33,6 @@ HTML - CSS - JavaScript - Vercel
 ## My role
 
 Design and build. Deployed from a private repository via Vercel.
-
-<!-- Screenshots: add an images/ folder and reference them here. Blur client/internal data before publishing. -->
 
 ---
 
